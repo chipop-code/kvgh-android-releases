@@ -1,0 +1,8 @@
+{
+  "platform": "ANDROID",
+  "version": "1.0.17",
+  "build_number": 316,
+  "patch_file": "kvgh_mobile_patch_v1.0.17_b316.kvghp",
+  "patch_sha256": "66048c711dc4866af7edf7706e8d3aef3203bfd6ffbd0014d4cf974569c8ba7e",
+  "updated_at": 1798680267
+}
